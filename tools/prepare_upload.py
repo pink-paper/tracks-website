@@ -22,7 +22,7 @@ def prepare(config, destination, preview=False):
         datetime.date.fromisoformat(config['effective_date'])
         if (config['hosting_location_de'].strip(), config['hosting_location_en'].strip()) not in [('Deutschland', 'Germany'), ('Österreich', 'Austria')]:
             raise ValueError('Der Datenschutztext ist für Hosting in Deutschland oder Österreich vorbereitet. Bei anderem Standort zuerst die Übermittlungsangaben prüfen lassen.')
-        if config['contact_email'] != 'tracks@pink-paper.de':
+        if config['contact_email'] != 'kontakt@pink-paper.de':
             raise ValueError('Eine andere Kontaktadresse muss zunächst auch in den Kontaktlinks aktualisiert werden.')
         if config['publisher'] != 'Henry Wegener':
             raise ValueError('Ein anderer Herausgeber muss zunächst auch in den Seitentexten aktualisiert werden.')
