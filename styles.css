@@ -135,7 +135,7 @@ details p { color: var(--muted); padding: 0 .25rem .75rem; }
  .developer-intro, .play-gallery { grid-template-columns: minmax(0,1fr); }
  .developer-intro h1 { max-width: 14ch; }
  .brand-paper { transform: none; }
- .play-gallery .phone-shot { width: min(80%, 19rem); }
+ .play-gallery .phone-shot, .detail .phone-shot { width: min(80%, 19rem); }
  .app-card .hero-art { order: -1; }
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; } }
