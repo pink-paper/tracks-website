@@ -139,3 +139,7 @@ details p { color: var(--muted); padding: 0 .25rem .75rem; }
  .app-card .hero-art { order: -1; }
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; } }
+.app-brand { gap: .6rem; color: var(--ink); font-weight: 760; font-size: 1.2rem; letter-spacing: -.02em; text-decoration: none; }
+.brand.app-brand img { width: 2.6rem; border-radius: .6rem; }
+.hero-art.logo-art img { width: min(84%, 26rem); }
+.hero-art img.app-icon { border-radius: 22%; }

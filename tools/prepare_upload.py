@@ -9,7 +9,7 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = ['index.html', 'en', 'de', 'tracks', 'assets', 'styles.css', 'language.js']
+PUBLIC = ['index.html', 'en', 'de', 'tracks', 'pentamaze', 'assets', 'styles.css', 'language.js']
 
 def prepare(config, destination, preview=False):
     required = ['publisher', 'care_of', 'street', 'postcode', 'city', 'country', 'contact_email', 'effective_date', 'hosting_location_de', 'hosting_location_en']
@@ -56,7 +56,7 @@ DirectoryIndex index.html
     (destination / '.htaccess').write_text('Require all denied\n' if preview else headers)
     (destination / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if preview else 'User-agent: *\nAllow: /\nSitemap: https://pink-paper.de/sitemap.xml\n')
     if not preview:
-        pages = ['en/','de/','tracks/en/','tracks/de/','en/legal/','de/legal/','en/privacy/','de/privacy/']
+        pages = ['en/','de/','tracks/en/','tracks/de/','pentamaze/en/','pentamaze/de/','en/legal/','de/legal/','en/privacy/','de/privacy/']
         (destination/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://pink-paper.de/'+p+'</loc></url>' for p in pages)+'</urlset>\n')
     return destination
 
