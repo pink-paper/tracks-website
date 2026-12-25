@@ -47,6 +47,11 @@ def prepare(config, destination, preview=False):
             path.write_text(text)
     headers = '''Options -Indexes
 DirectoryIndex index.html
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\\.pink-paper\\.de$ [NC]
+  RewriteRule ^ https://pink-paper.de%{REQUEST_URI} [R=301,L]
+</IfModule>
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
