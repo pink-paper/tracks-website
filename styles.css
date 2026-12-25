@@ -139,3 +139,7 @@ details p { color: var(--muted); padding: 0 .25rem .75rem; }
  .app-card .hero-art { order: -1; }
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; } }
+.app-card-copy p.app-note { font-size: .9rem; margin-top: -.4rem; }
+.hero-art.calm-art { background: #fce4ec; }
+.hero-art.calm-art::before, .hero-art.calm-art::after { display: none; }
+.hero-art.calm-art img { width: min(38%, 9rem); filter: drop-shadow(0 .6rem .9rem #c2185b33); }
