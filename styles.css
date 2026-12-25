@@ -143,3 +143,7 @@ details p { color: var(--muted); padding: 0 .25rem .75rem; }
 .hero-art.calm-art { background: #fce4ec; }
 .hero-art.calm-art::before, .hero-art.calm-art::after { display: none; }
 .hero-art.calm-art img { width: min(38%, 9rem); filter: drop-shadow(0 .6rem .9rem #c2185b33); }
+.app-brand { gap: .6rem; color: var(--ink); font-weight: 760; font-size: 1.2rem; letter-spacing: -.02em; text-decoration: none; }
+.brand.app-brand img { width: 2.6rem; border-radius: .6rem; }
+.hero-art.logo-art img { width: min(84%, 26rem); }
+.hero-art img.app-icon { border-radius: 22%; }
